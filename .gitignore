@@ -1,0 +1,20 @@
+# Visual Studio user and workspace state
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+~$*
+
+# .NET build and test artifacts
+**/bin/
+**/obj/
+**/TestResults/
+
+# Temporary files created during editing/rendering
+*.tmp
+.template-render/
+
+# Windows/macOS metadata
+Thumbs.db
+.DS_Store
