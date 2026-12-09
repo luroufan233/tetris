@@ -1,0 +1,40 @@
+{
+  "Width": 12,
+  "Height": 16,
+  "ActiveScoringMode": "MultiLineBonus",
+  "ScoringModes": [
+    { "Name": "Linear", "PointsPerLine": 100, "Rules": [] },
+    { "Name": "MultiLineBonus", "PointsPerLine": 100, "Rules": [
+      { "Lines": 1, "Points": 100 },
+      { "Lines": 2, "Points": 400 },
+      { "Lines": 3, "Points": 800 },
+      { "Lines": 4, "Points": 1600 }
+    ] }
+  ],
+  "LinesPerLevel": 10,
+  "BaseDropMilliseconds": 700,
+  "SpeedupMillisecondsPerLevel": 60,
+  "MinimumDropMilliseconds": 90,
+  "ActiveMode": "TimedTarget",
+  "Modes": [
+    { "Name": "Classic", "StartingLevel": 1, "TargetLines": 0, "TimeLimitSeconds": 0 },
+    { "Name": "TimedTarget", "StartingLevel": 1, "TargetLines": 10, "TimeLimitSeconds": 120 }
+  ],
+  "TestSetup": {
+    "Enabled": true,
+    "InitialRowsFromBottom": 3,
+    "InitialRowPattern": "111111111110",
+    "StartingPiece": "I",
+    "NextPiece": "I"
+  },
+  "Pieces": [
+    { "Name": "I", "Rows": ["1111"] },
+    { "Name": "O", "Rows": ["11", "11"] },
+    { "Name": "T", "Rows": ["010", "111"] },
+    { "Name": "S", "Rows": ["011", "110"] },
+    { "Name": "Z", "Rows": ["110", "011"] },
+    { "Name": "J", "Rows": ["100", "111"] },
+    { "Name": "L", "Rows": ["001", "111"] },
+    {"Name": "Plus", "Rows": ["010", "111", "010"] }
+  ]
+}
